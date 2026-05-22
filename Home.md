@@ -47,7 +47,7 @@ Welcome to the Felix- wiki!
 <section id="contact">
     <h2>Contact</h2>
     <div class="card">
-        <p>Email: yourname@email.com</p>
+        <p>Email: nkansahfelix375@gmail.com</p>
     </div>
 </section>
 
